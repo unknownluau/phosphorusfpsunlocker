@@ -55,7 +55,7 @@
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <ResourceCompile Include="caelusfpsunlocker.rc">
+    <ResourceCompile Include="phosphorusfpsunlocker.rc">
       <Filter>Resource Files</Filter>
     </ResourceCompile>
   </ItemGroup>
